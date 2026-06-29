@@ -1,0 +1,396 @@
+canonical_identifier: bkk:krp/KR3ep092/v1
+canonical_location: https://kanripo.org/bkk/KR3ep092/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 孫氏醫案
+  identifiers:
+    krp: KR3ep092
+  tags:
+    kr-categories: KR3ep
+  source:
+    repository: tls-texts
+    path: data/tls/KR3ep092.xml
+  edition:
+    short: bkk
+assets:
+  parts:
+  - {seq: 0, filename: KR3ep092_000.yaml, hash: 'sha256:db45b0c5252cc62546a603029a97e19eca64f826d16dcf9df1e42878de0513b1'}
+  - {seq: 1, filename: KR3ep092_001.yaml, hash: 'sha256:9dcfcde9e35c8575146a0a09c850035c1fc428056ce0e466971207bb20594261'}
+  - {seq: 2, filename: KR3ep092_002.yaml, hash: 'sha256:5eafa3805f61d9f8c0fa06d1a0cf23c81a75edccafbcd82a6a24f8a743bddac4'}
+  - {seq: 3, filename: KR3ep092_003.yaml, hash: 'sha256:68c2d7bbac33012521ccbb41c513ab0829bd32dad371dd7587662a0b638449ea'}
+  - {seq: 4, filename: KR3ep092_004.yaml, hash: 'sha256:744adc02aaba5c03f0d213e575a99ede83625c167c013f8feb31b5c52f43594d'}
+  - {seq: 5, filename: KR3ep092_005.yaml, hash: 'sha256:cf78b25c9e937cad334068e84e81a7c8ff8460cdf3cf537dcc279af9856205c1'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR3ep092_000.markers.yaml, hash: 'sha256:d95f72a47095668ff7d25126ccbe3842151b20649633a82a12bf63d530c76a63'}
+  - {seq: 1, role: markers, filename: assets/KR3ep092_001.markers.yaml, hash: 'sha256:502e79b497a7ee433c55f310c5ed8cadb94146444a782f70cb12082ef587463d'}
+  - {seq: 2, role: markers, filename: assets/KR3ep092_002.markers.yaml, hash: 'sha256:8063a86fd504f0b65650180a63fe5bd1597e6d34a716b3aec9ffb71212b1f99e'}
+  - {seq: 3, role: markers, filename: assets/KR3ep092_003.markers.yaml, hash: 'sha256:87adf30c2766ed86ed7b755515202819a38066bf1664383e95386e090ee93733'}
+  - {seq: 4, role: markers, filename: assets/KR3ep092_004.markers.yaml, hash: 'sha256:7b4e213a4c129467c354159d49fdf92a1ae495aaab9a47ac0bd144287461d9dc'}
+  - {seq: 5, role: markers, filename: assets/KR3ep092_005.markers.yaml, hash: 'sha256:e8fb878fe4b23b4960eb183a1fd66155966a895b8c08d1fb001dc32d839adfe9'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR3ep092_jc_000-d2.h1s1
+    span:
+    - front
+    - 0
+    - 928
+  label: 生生子醫案序
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ep092_jc_000-d3.h1s1
+    span:
+    - front
+    - 928
+    - 1255
+  label: 刻生生子醫案序
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ep092_jc_000-d4.h1s1
+    span:
+    - front
+    - 1255
+    - 1847
+  label: 刻生生子孫文垣醫案序
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ep092_jc_000-d5.h1s1
+    span:
+    - front
+    - 1847
+    - 2156
+  label: 孫君醫案序
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ep092_jc_000-d6.h1s1
+    span:
+    - front
+    - 2156
+    - 2829
+  label: 孫氏醫案序
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ep092_jc_000-d7.h1s1
+    span:
+    - front
+    - 2829
+    - 3716
+  label: 族叔生生子醫案小序
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ep092_jc_000-d7d6
+    span:
+    - front
+    - 3369
+    - 3555
+  label: 醫案小引
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep092_jc_000-d7d7
+    span:
+    - front
+    - 3555
+    - 3716
+  label: 孫東宿先生像贊
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep092_jc_000-d9.h1s1
+    span:
+    - front
+    - 3716
+    - 4324
+  label: 贈太醫孫君東宿序
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ep092_jc_000-d11.h1s1
+    span:
+    - front
+    - 4324
+    - 4801
+  label: 贈孫太醫東宿先生序
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ep092_jc_000-d12.h1s1
+    span:
+    - front
+    - 4801
+    - 5198
+  label: 新安東宿孫君贈行篇什序
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ep092_jc_000-d8.h1s1
+    span:
+    - body
+    - 0
+    - 877
+  label: 諸縉紳名家贈文
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ep092_jc_000-d8d2
+    span:
+    - body
+    - 7
+    - 877
+  label: 贈太醫東宿孫君序
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep092_jc_000-d10.h1s1
+    span:
+    - body
+    - 877
+    - 1513
+  label: 醫說贈孫君東宿
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ep092_jc_000-d13.h1s1
+    span:
+    - body
+    - 1513
+    - 3035
+  label: 諸家贈詩
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ep092_jc_000-d13d2
+    span:
+    - body
+    - 1517
+    - 2715
+  label: 贈太醫東宿孫君二首
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep092_jc_000-d13d3
+    span:
+    - body
+    - 2715
+    - 2981
+  label: 贈族弟東宿高手
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep092_jc_000-d13d4
+    span:
+    - body
+    - 2981
+    - 3035
+  label: 贈孫東宿先生一首
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep092_jc_000-d14.h1s1
+    span:
+    - body
+    - 3035
+    - 3099
+  label: 贈孫東宿先生一首
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ep092_jc_000-d15.h1s1
+    span:
+    - body
+    - 3099
+    - 3236
+  label: 贈孫君東宿一首
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ep092_jc_000-d16.h1s1
+    span:
+    - body
+    - 3236
+    - 3361
+  label: 贈東宿先生國醫
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ep092_jc_000-d17.h1s1
+    span:
+    - body
+    - 3361
+    - 4045
+  label: 贈孫君東宿
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ep092_jc_000-d17d34
+    span:
+    - body
+    - 3993
+    - 4045
+  label: 東宿丈見過賦贈
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep092_jc_000-d18.h1s1
+    span:
+    - body
+    - 4045
+    - 4325
+  label: 諸縉紳名家尺牘
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ep092_jc_000-d18d2
+    span:
+    - body
+    - 4052
+    - 4156
+  label: 潘見所老先生寄
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep092_jc_000-d18d3
+    span:
+    - body
+    - 4156
+    - 4325
+  label: 文湘南老先生寄
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ep092_jc_001-d19.h1s1
+    span:
+    - body
+    - 0
+    - 19379
+  label: 一卷
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR3ep092_jc_001-d19d2
+    span:
+    - body
+    - 2
+    - 19379
+  label: 三吳治驗
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ep092_jc_002-d20.h1s1
+    span:
+    - body
+    - 0
+    - 21741
+  label: 二卷
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR3ep092_jc_002-d20d2
+    span:
+    - body
+    - 2
+    - 21741
+  label: 三吳治驗
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ep092_jc_003-d21.h1s1
+    span:
+    - body
+    - 0
+    - 23463
+  label: 三卷
+  type: section
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR3ep092_jc_003-d21d2
+    span:
+    - body
+    - 2
+    - 23463
+  label: 新都治驗
+  type: section
+  level: 2
+- ref:
+    seq: 4
+    marker_id: KR3ep092_jc_004-d22.h1s1
+    span:
+    - body
+    - 0
+    - 26297
+  label: 四卷
+  type: section
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR3ep092_jc_004-d22d2
+    span:
+    - body
+    - 2
+    - 26297
+  label: 新都治驗
+  type: section
+  level: 2
+- ref:
+    seq: 5
+    marker_id: KR3ep092_jc_005-d23.h1s1
+    span:
+    - body
+    - 0
+    - 10557
+  label: 五卷
+  type: section
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR3ep092_jc_005-d23d2
+    span:
+    - body
+    - 2
+    - 10557
+  label: 宜興治驗
+  type: section
+  level: 2
+hash: sha256:999b283c0ec9792b066a3726f6a9d089522e8adddf5f21fc5721ef2ee2868919
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
