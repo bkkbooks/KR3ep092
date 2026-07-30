@@ -16,14 +16,14 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 0, filename: KR3ep092_000.yaml, hash: 'sha256:b9632d3af2813e05d97cc6fdb789f0ad6a6779717183319f44cc4f60496ea534'}
+  - {seq: 0, filename: KR3ep092_000.yaml, hash: 'sha256:d0da1525424635fc16330e3cf84f6161d2fc9be1ab7f3cd0cf81cf4ce6c6f616'}
   - {seq: 1, filename: KR3ep092_001.yaml, hash: 'sha256:698376cc7d5ee1195f33515e5238744c0e02e4e02edd5fc3d27c7b82b207e4b7'}
   - {seq: 2, filename: KR3ep092_002.yaml, hash: 'sha256:2af798820d1af37dee27b8385225af80a527e0d9d3745da4936630414b8ef79a'}
   - {seq: 3, filename: KR3ep092_003.yaml, hash: 'sha256:1ea93b72315f304530e7a0c3e7d822c50a6395903115d0bd95b2073ca550787b'}
   - {seq: 4, filename: KR3ep092_004.yaml, hash: 'sha256:a71118c3a303eec8eb66ae14fd31c6da165bef9129fcf9e0c5d93ff8721251fb'}
   - {seq: 5, filename: KR3ep092_005.yaml, hash: 'sha256:c12a092c0ea4f09ee03297d55d175918523e3cef951268f026fa0e25f83f4f83'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3ep092_000.markers.yaml, hash: 'sha256:fad14f75e91af2d9b2d68a033b3de9c792bd3127de23fd1408410563e7ce5e2f'}
+  - {seq: 0, role: markers, filename: assets/KR3ep092_000.markers.yaml, hash: 'sha256:f995caf7530e1a2436075340b0a6ab1e5e990676a3942846c596294c3615cd89'}
   - {seq: 1, role: markers, filename: assets/KR3ep092_001.markers.yaml, hash: 'sha256:e55d2c1c799f66447ec6059e162950a5e777de8abca1b4dbd564d983a0681323'}
   - {seq: 2, role: markers, filename: assets/KR3ep092_002.markers.yaml, hash: 'sha256:cf36910da9d6d6a36da89e7536736c6e6cd217a40747434cd48e69ec61f2192b'}
   - {seq: 3, role: markers, filename: assets/KR3ep092_003.markers.yaml, hash: 'sha256:3cab48e30d42c2021c9030bd2f6f8cad7dabb443e73d62b39bdb6228b3424f90'}
@@ -34,7 +34,7 @@ table_of_contents:
     seq: 0
     marker_id: KR3ep092_jc_000-d2.h1s1
     span:
-    - front
+    - body
     - 0
     - 928
   label: 生生子醫案序
@@ -44,7 +44,7 @@ table_of_contents:
     seq: 0
     marker_id: KR3ep092_jc_000-d3.h1s1
     span:
-    - front
+    - body
     - 928
     - 1255
   label: 刻生生子醫案序
@@ -54,7 +54,7 @@ table_of_contents:
     seq: 0
     marker_id: KR3ep092_jc_000-d4.h1s1
     span:
-    - front
+    - body
     - 1255
     - 1847
   label: 刻生生子孫文垣醫案序
@@ -64,7 +64,7 @@ table_of_contents:
     seq: 0
     marker_id: KR3ep092_jc_000-d5.h1s1
     span:
-    - front
+    - body
     - 1847
     - 2156
   label: 孫君醫案序
@@ -74,7 +74,7 @@ table_of_contents:
     seq: 0
     marker_id: KR3ep092_jc_000-d6.h1s1
     span:
-    - front
+    - body
     - 2156
     - 2829
   label: 孫氏醫案序
@@ -84,7 +84,7 @@ table_of_contents:
     seq: 0
     marker_id: KR3ep092_jc_000-d7.h1s1
     span:
-    - front
+    - body
     - 2829
     - 3716
   label: 族叔生生子醫案小序
@@ -94,7 +94,7 @@ table_of_contents:
     seq: 0
     marker_id: KR3ep092_jc_000-d7d6
     span:
-    - front
+    - body
     - 3369
     - 3555
   label: 醫案小引
@@ -104,7 +104,7 @@ table_of_contents:
     seq: 0
     marker_id: KR3ep092_jc_000-d7d7
     span:
-    - front
+    - body
     - 3555
     - 3716
   label: 孫東宿先生像贊
@@ -114,7 +114,7 @@ table_of_contents:
     seq: 0
     marker_id: KR3ep092_jc_000-d9.h1s1
     span:
-    - front
+    - body
     - 3716
     - 4324
   label: 贈太醫孫君東宿序
@@ -124,7 +124,7 @@ table_of_contents:
     seq: 0
     marker_id: KR3ep092_jc_000-d11.h1s1
     span:
-    - front
+    - body
     - 4324
     - 4801
   label: 贈孫太醫東宿先生序
@@ -134,7 +134,7 @@ table_of_contents:
     seq: 0
     marker_id: KR3ep092_jc_000-d12.h1s1
     span:
-    - front
+    - body
     - 4801
     - 5198
   label: 新安東宿孫君贈行篇什序
@@ -145,8 +145,8 @@ table_of_contents:
     marker_id: KR3ep092_jc_000-d8.h1s1
     span:
     - body
-    - 0
-    - 877
+    - 5198
+    - 6075
   label: 諸縉紳名家贈文
   type: section
   level: 1
@@ -155,8 +155,8 @@ table_of_contents:
     marker_id: KR3ep092_jc_000-d8d2
     span:
     - body
-    - 7
-    - 877
+    - 5205
+    - 6075
   label: 贈太醫東宿孫君序
   type: section
   level: 2
@@ -165,8 +165,8 @@ table_of_contents:
     marker_id: KR3ep092_jc_000-d10.h1s1
     span:
     - body
-    - 877
-    - 1513
+    - 6075
+    - 6711
   label: 醫說贈孫君東宿
   type: section
   level: 1
@@ -175,8 +175,8 @@ table_of_contents:
     marker_id: KR3ep092_jc_000-d13.h1s1
     span:
     - body
-    - 1513
-    - 3035
+    - 6711
+    - 8233
   label: 諸家贈詩
   type: section
   level: 1
@@ -185,8 +185,8 @@ table_of_contents:
     marker_id: KR3ep092_jc_000-d13d2
     span:
     - body
-    - 1517
-    - 2715
+    - 6715
+    - 7913
   label: 贈太醫東宿孫君二首
   type: section
   level: 2
@@ -195,8 +195,8 @@ table_of_contents:
     marker_id: KR3ep092_jc_000-d13d3
     span:
     - body
-    - 2715
-    - 2981
+    - 7913
+    - 8179
   label: 贈族弟東宿高手
   type: section
   level: 2
@@ -205,8 +205,8 @@ table_of_contents:
     marker_id: KR3ep092_jc_000-d13d4
     span:
     - body
-    - 2981
-    - 3035
+    - 8179
+    - 8233
   label: 贈孫東宿先生一首
   type: section
   level: 2
@@ -215,8 +215,8 @@ table_of_contents:
     marker_id: KR3ep092_jc_000-d14.h1s1
     span:
     - body
-    - 3035
-    - 3099
+    - 8233
+    - 8297
   label: 贈孫東宿先生一首
   type: section
   level: 1
@@ -225,8 +225,8 @@ table_of_contents:
     marker_id: KR3ep092_jc_000-d15.h1s1
     span:
     - body
-    - 3099
-    - 3236
+    - 8297
+    - 8434
   label: 贈孫君東宿一首
   type: section
   level: 1
@@ -235,8 +235,8 @@ table_of_contents:
     marker_id: KR3ep092_jc_000-d16.h1s1
     span:
     - body
-    - 3236
-    - 3361
+    - 8434
+    - 8559
   label: 贈東宿先生國醫
   type: section
   level: 1
@@ -245,8 +245,8 @@ table_of_contents:
     marker_id: KR3ep092_jc_000-d17.h1s1
     span:
     - body
-    - 3361
-    - 4045
+    - 8559
+    - 9243
   label: 贈孫君東宿
   type: section
   level: 1
@@ -255,8 +255,8 @@ table_of_contents:
     marker_id: KR3ep092_jc_000-d17d34
     span:
     - body
-    - 3993
-    - 4045
+    - 9191
+    - 9243
   label: 東宿丈見過賦贈
   type: section
   level: 2
@@ -265,8 +265,8 @@ table_of_contents:
     marker_id: KR3ep092_jc_000-d18.h1s1
     span:
     - body
-    - 4045
-    - 4325
+    - 9243
+    - 9523
   label: 諸縉紳名家尺牘
   type: section
   level: 1
@@ -275,8 +275,8 @@ table_of_contents:
     marker_id: KR3ep092_jc_000-d18d2
     span:
     - body
-    - 4052
-    - 4156
+    - 9250
+    - 9354
   label: 潘見所老先生寄
   type: section
   level: 2
@@ -285,8 +285,8 @@ table_of_contents:
     marker_id: KR3ep092_jc_000-d18d3
     span:
     - body
-    - 4156
-    - 4325
+    - 9354
+    - 9523
   label: 文湘南老先生寄
   type: section
   level: 2
@@ -390,7 +390,7 @@ table_of_contents:
   label: 宜興治驗
   type: section
   level: 2
-hash: sha256:36fdaa4baa5aaef323f6ca00881eb22bb433f7a525c1f4cd3eb85383392c1c8c
+hash: sha256:19e44cf31b852b5e992e95b3dd8abdb8331728fb8957f7df29dc1b3e388e2d99
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
